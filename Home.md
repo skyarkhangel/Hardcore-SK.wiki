@@ -1,1 +1,1 @@
-1. Exposed APIs
+Not a wiki about how to play
